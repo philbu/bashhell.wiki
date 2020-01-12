@@ -1,5 +1,5 @@
 Welcome to the bashhell wiki!
-
+ 
 Here are some explanations:
 
 # Manipulated Commands
